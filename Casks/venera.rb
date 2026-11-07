@@ -1,6 +1,6 @@
 cask "venera" do
-  version "1.15.0,209"
-  sha256 "538cb315122ba5937051e111561680989364cc187641034566e98f465f1b7d36"
+  version "1.17.0,211"
+  sha256 "e7614cef26646b70dee3b0af33fd236f954e893f109fae277b864bf17d778604"
 
   url "https://github.com/haukuen/venera/releases/download/v#{version.csv.first}/venera-#{version.csv.first}+#{version.csv.second}.dmg"
   name "Venera"
@@ -25,7 +25,7 @@ cask "venera" do
 
   depends_on :macos
 
-  app "Venera.app"
+  app "venera.app"
 
   zap trash: [
     "~/Library/Application Scripts/io.github.haukuen.venera",
