@@ -1,6 +1,6 @@
 cask "venera" do
-  version "1.17.0,211"
-  sha256 "e7614cef26646b70dee3b0af33fd236f954e893f109fae277b864bf17d778604"
+  version "1.17.1,212"
+  sha256 "7fce83ca98289541318f58b18baaea6b5083a39ad5fa2eac76854e6e92afff07"
 
   url "https://github.com/haukuen/venera/releases/download/v#{version.csv.first}/venera-#{version.csv.first}+#{version.csv.second}.dmg"
   name "Venera"
@@ -23,7 +23,7 @@ cask "venera" do
     end
   end
 
-  depends_on :macos
+  depends_on macos: :monterey
 
   app "venera.app"
 
