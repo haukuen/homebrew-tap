@@ -15,7 +15,7 @@ concurrency:
 jobs:
   bump:
     if: github.repository == 'haukuen/homebrew-tap'
-    runs-on: macos-latest
+    runs-on: ubuntu-latest
 
     env:
       HOMEBREW_GITHUB_API_TOKEN: ${{ secrets.HOMEBREW_GITHUB_API_TOKEN }}
