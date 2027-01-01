@@ -1,6 +1,6 @@
 cask "venera" do
-  version "1.17.2,213"
-  sha256 "f37fb9137a70acd710af29a96145dadc982db6c50e93b857685b519bbae07dd3"
+  version "1.18.0,214"
+  sha256 "f2cf451923adfe1d7d6fd7819e6245e713d88211634f4bef476e13d3ffe10b7e"
 
   url "https://github.com/haukuen/venera/releases/download/v#{version.csv.first}/venera-#{version.csv.first}+#{version.csv.second}.dmg"
   name "Venera"
